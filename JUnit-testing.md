@@ -4,5 +4,5 @@
 4) Sprawdź pokrycie testami: (analyze/show coverage data)
 5) Wygeneruj raport pokrycia testami(raport jest dołączony do repozystorium): (analyze/generate coverage report), podaj ścieżkę do projektu  
 
-
+[Link do raportu pokrycia testami](https://rawgit.com/s7impi/HelloWorld/master/index.html)
 

@@ -1,0 +1,3 @@
+1. Każde issue ma swoją nazwę, typu: PBG-12
+2. Komitując z komenatrzem `PBG-12 #comment Zrobiłem w godzinę do końca #time 0d 1h #resolve` JIRA loguje czas dla danego issue i go zamyka.
+3. WAŻNE! Wasz e-mail na JIRA należy zmienić, aby był taki sam, jak e-mail na GitHubie. Inaczej czas nie będzie logowany, nie będzie można zamknąć issue, nie można będzie skojrzarzyć dokładnie profil GitHub i JIRA komitującej osoby.

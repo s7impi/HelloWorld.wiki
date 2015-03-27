@@ -1,0 +1,1 @@
+[JIRA połączona z GitHub ](https://confluence.atlassian.com/display/BITBUCKET/Linking+Bitbucket+and+GitHub+accounts+to+JIRA)

@@ -38,6 +38,7 @@ Wersja 3
 7. Zalogowany klient może dodawać oceny i recenzję gier z listy gier w sklepie.
 
 Wersja 4
+
 1. Zalogowany klient może wystawiać swoje gry na sprzedaż, jeżeli jego profil jest poprawnie uzupełniony, w tym podane są dane do przelewu bankowego.
 2. Zalogowany klient może wystawiać wycofać swoją grę ze sprzedaży, jeżeli nikt jej jeszcze nie kupił.
 3. Klient może przeglądać i kupować używane gry innych klientów, tak samo jak gry nowe, przy czym gry używane będą umieszczone na liście w oddzielnej kategorii.

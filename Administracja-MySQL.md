@@ -1,7 +1,6 @@
-1.  Aby urochomic server mySQL wpchodzimy do katalogu `bin` 
+1. Aby urochomic server mySQL wpchodzimy do katalogu `bin` 
 po czym wywolujemy komende
 `mysqld --console`
-
 `--console` pozwalazobaczyc dodatkowe informacje o serverze
 
 2.  aby server mySQL zamknąć wpisujemy
@@ -11,7 +10,6 @@ po czym wywolujemy komende
 3.  Poniższe polecenie uruchamia połączenie z 
 bazą danych wykorzystywaną w projekcie:  
 `mysql -u root -p pikdb`  
-  
 Wymagane jest wprowadzenie hasła:  
 `Enter password: 12pik34`
 (Jeżeli odpalamy to lokalnie standardowe hasło to `root`)

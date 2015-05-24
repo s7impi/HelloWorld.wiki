@@ -1,3 +1,12 @@
+Aby urochomic server mySQL wpchodzimy do katalogu `bin` po czym wywolujemy komende
+`mysqld --console`
+
+`--console` pozwalazobaczyc dodatkowe informacje o serverze
+
+aby server mySQL zamknąć wpisujemy
+`myslqadmin -u root -p shutdown`
+
+
 Poniższe polecenie uruchamia połączenie z bazą danych wykorzystywaną w projekcie:  
 `mysql -u root -p pikdb`  
   

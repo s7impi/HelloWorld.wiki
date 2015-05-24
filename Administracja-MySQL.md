@@ -1,17 +1,30 @@
-Aby urochomic server mySQL wpchodzimy do katalogu `bin` po czym wywolujemy komende
+1.  Aby urochomic server mySQL wpchodzimy do katalogu `bin` 
+po czym wywolujemy komende
 `mysqld --console`
 
 `--console` pozwalazobaczyc dodatkowe informacje o serverze
 
-aby server mySQL zamknąć wpisujemy
+2.  aby server mySQL zamknąć wpisujemy
 `myslqadmin -u root -p shutdown`
 
 
-Poniższe polecenie uruchamia połączenie z bazą danych wykorzystywaną w projekcie:  
+3.  Poniższe polecenie uruchamia połączenie z 
+bazą danych wykorzystywaną w projekcie:  
 `mysql -u root -p pikdb`  
   
 Wymagane jest wprowadzenie hasła:  
-`Enter password: 12pik34`  
+`Enter password: 12pik34`
+(Jeżeli odpalamy to lokalnie standardowe hasło to `root`)
+
+4.  Jeżeli chcemy ręcznie utworzyć naszą bazę wykomujemy punkt 3. i wpisujemy komende:
+`CREATE DATABASE pikdb;`
+co utworzy nasza baze, po czym dodajemy:
+`USE pikdb` 
+co wybierze (select / focus) nam tę bazę do pracy
+następnie wpisyjmeny:
+`script <ścieżka do skryptu>\pikdb.sql`
+co utworzy nam tabele w bazie.
+
   
 Przydatne polecenia:  
 `SHOW TABLES;` - _wyświetla zawartość bazy danych_  

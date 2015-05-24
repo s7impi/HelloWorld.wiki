@@ -1,7 +1,6 @@
 1. Aby urochomic server mySQL wpchodzimy do katalogu `bin` 
 po czym wywolujemy komende
-`mysqld --console`
-`--console` pozwalazobaczyc dodatkowe informacje o serverze
+`mysqld --console`.    `--console` pozwalazobaczyc dodatkowe informacje o serverze
 
 2.  aby server mySQL zamknąć wpisujemy
 `myslqadmin -u root -p shutdown`

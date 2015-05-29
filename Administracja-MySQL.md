@@ -28,3 +28,9 @@ Przydatne polecenia:
 `DESCRIBE table;` - _wyświetla informacje o polach tabeli_ **table**  
 `source script.sql` - _wykonuje skrypt_ **script.sql**  
 `exit` - _kończy połączenie z bazą danych_
+
+
+###Nowy skrypt: pikdbnew.sql
+
+Narazie widze ze nie da sie tego ladnie zaladowac ze skryptu przez konsole
+polecam ladowac przez IntelliJ lub MySQL Workbench, wstawie info jak wybadam co i jak.

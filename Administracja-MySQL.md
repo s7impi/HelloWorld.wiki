@@ -19,7 +19,7 @@ co utworzy nasza baze, po czym dodajemy:
 `USE pikdb` 
 co wybierze (select / focus) nam tę bazę do pracy
 następnie wpisyjmeny:
-`script <ścieżka do skryptu>\pikdb.sql`
+`source <ścieżka do skryptu>\pikdb.sql`
 co utworzy nam tabele w bazie.
 
   
